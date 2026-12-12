@@ -1,0 +1,86 @@
+# Kaspi Seller Delivery Cost and Profitability Analysis
+
+## 1. Project Overview
+
+This project analyzes how delivery tariffs affect the profitability of Kaspi.kz sellers.
+
+The main objective is to identify which order groups experience the highest delivery cost as a percentage of gross margin.
+
+The analysis focuses on:
+- Order size (Small vs Large)
+- Delivery type (City vs Kazakhstan)
+- Delivery tariffs in 2025 and 2026
+- Profit after delivery costs
+
+## 2. Business Problem
+
+Changes in delivery tariffs can reduce sellers' profit margins. Smaller orders may be particularly affected because delivery costs represent a larger share of their gross margin.
+
+The project identifies the groups most exposed to delivery costs and provides recommendations for sellers.
+
+## 3. Dataset
+
+The dataset contains 1,200 simulated orders and 18 columns.
+
+It includes:
+- Order value and weight
+- Product category
+- Delivery type
+- Gross margin
+- Official 2025 and 2026 delivery tariffs
+- Profit after delivery
+- Delivery cost share
+
+**Important:** The dataset contains simulated orders, not actual Kaspi seller transactions. Official Kaspi tariff schedules were applied to hypothetical order characteristics.
+
+## 4. Data Sources
+
+1. Kaspi.kz — Official 2025 delivery tariff schedule, effective February 3, 2025.
+2. Kaspi.kz — Official 2026 delivery tariff schedule, effective January 1, 2026.
+3. Kaspi.kz — Official information about delivery tariff changes and logistics costs.
+4. Kaspi.kz — Delivery process documentation.
+
+## 5. Methodology
+
+- Data generation using Python and NumPy.
+- Data cleaning and validation using Pandas.
+- Descriptive statistics and visualizations.
+- Independent-samples Welch's t-tests.
+- Significance level: 0.05.
+
+## 6. Hypothesis Testing Results
+
+### Hypothesis 1: Small vs Large Orders
+
+- Small orders: 43.45% average delivery cost share.
+- Large orders: 22.69%.
+- p-value: less than 0.001.
+- Decision: Reject H0.
+
+### Hypothesis 2: City vs Kazakhstan Delivery
+
+- City: 29.94%.
+- Kazakhstan: 35.10%.
+- p-value: less than 0.001.
+- Decision: Reject H0.
+
+These results describe the simulated dataset and cannot be generalized to all Kaspi sellers.
+
+## 7. Main Conclusion
+
+Delivery costs represent a higher share of gross margin for small orders and Kazakhstan deliveries in this simulation.
+
+Sellers should monitor delivery costs relative to gross margin and consider delivery type, order value, and product weight when setting prices.
+
+## 8. Repository Contents
+
+- `data_raw.csv` — Original simulated dataset.
+- `data_clean.csv` — Cleaned and validated dataset.
+- `data_dictionary.csv` — Data dictionary.
+- `analysis.ipynb` — Python analysis notebook.
+- `data_note.pdf` — Dataset documentation.
+- `memo.pdf` — Executive summary and recommendations.
+
+## 9. Limitations
+
+The analysis uses simulated data and official tariff schedules. It does not contain confidential or actual Kaspi seller transactions. The findings should be treated as a scenario analysis rather than evidence of actual seller profitability.
