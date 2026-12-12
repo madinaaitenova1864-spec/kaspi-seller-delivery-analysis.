@@ -1,0 +1,19 @@
+Column Name,Description,Data Type,Unit,Allowed Values / Range,Missing Value Code
+order_id,Unique order identifier,Categorical,ID,Unique order ID,None
+seller_id,Seller identifier,Categorical,ID,SELLER001–SELLER100,None
+order_date,Simulated order date,Date,Date,2026 dates,None
+product_category,Product category,Categorical,Category,"Electronics, Beauty, Clothing, Home, Sports, Food",None
+delivery_type,Delivery destination type,Categorical,Category,City or Kazakhstan,None
+order_value_kzt,Total order value,Numeric,KZT,Positive values,None
+order_weight_kg,Order weight,Numeric,Kg,Positive values,None
+product_cost_kzt,Cost of products,Numeric,KZT,Positive values,None
+gross_margin_kzt,Revenue minus product cost,Numeric,KZT,Positive values,None
+weight_band,Order weight category,Categorical,Kg range,Weight categories used in dataset,None
+delivery_tariff_2025_kzt,Official 2025 delivery tariff,Numeric,KZT,0 or positive tariff,None
+delivery_tariff_2026_kzt,Official 2026 delivery tariff,Numeric,KZT,Positive tariff,None
+profit_after_delivery_2025_kzt,Gross margin minus 2025 delivery tariff,Numeric,KZT,Can be negative,None
+profit_after_delivery_2026_kzt,Gross margin minus 2026 delivery tariff,Numeric,KZT,Can be negative,None
+delivery_cost_share_2025_pct,2025 delivery tariff as percentage of gross margin,Numeric,%,0 or positive,None
+delivery_cost_share_2026_pct,2026 delivery tariff as percentage of gross margin,Numeric,%,Positive percentage,None
+tariff_change_kzt,Difference between 2026 and 2025 tariffs,Numeric,KZT,Zero or positive in this dataset,None
+order_size_group,Order size classification,Categorical,Category,Small or Large,None
