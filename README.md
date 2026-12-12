@@ -1,5 +1,3 @@
-## 10. Public Sources and Evidence
-
 1. **Kaspi.kz — 2025 Delivery Tariffs.** Official tariff schedule effective February 3, 2025. It shows that delivery charges depend on order value, weight, and destination.  
    https://guide.kaspi.kz/cdn/content/pay/Informatsiya-o-stoimosti-uslug-k-dogovoru-s-Kaspi-Magazinom-Kaspi-Dostavka.pdf
 
@@ -12,7 +10,7 @@
 4. **Kaspi.kz — Annual Report 2025 (Form 20-F).** Public company report providing business and logistics context.  
    https://www.sec.gov/Archives/edgar/data/1985487/000198548726000008/kspi-20251231.htm
 
-## 11. Simulation and Reproducibility
+Simulation and Reproducibility
 
 The dataset was generated using Python and NumPy. It does not contain actual Kaspi transaction records.
 
